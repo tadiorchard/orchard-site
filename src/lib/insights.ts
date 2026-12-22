@@ -4,6 +4,7 @@ import locumCoveragePlanning from "@/assets/article-2.1.png";
 import physicianLocumHero from "@/assets/Article-3.png";
 import assignmentChecklistHero from "@/assets/Article-4.png";
 import opportunitySearchHero from "@/assets/Article-5.png";
+import continuityOfCareHero from "@/assets/Article-6.png";
 
 /**
  * Insights & Resources — the articles and the shape they are written in.
@@ -1032,6 +1033,125 @@ export const ARTICLES: Article[] = [
       ],
       label: "Browse Current Locum Tenens Opportunities",
       to: "/jobs",
+    },
+  },
+  {
+    slug: "locum-tenens-continuity-of-care",
+    image: continuityOfCareHero,
+    imageAlt:
+      "Three clinicians reviewing a laptop together beside a board showing physician coverage by department",
+    title: "How Locum Tenens Helps Healthcare Facilities Maintain Continuity of Care",
+    summary:
+      "How temporary physician coverage helps facilities protect appointments, support existing teams, and keep departments running through a staffing gap.",
+    published: "2026-12-22",
+    topic: "Locum Tenens",
+    audience: "Hospitals",
+    body: [
+      {
+        kind: "p",
+        text: "Maintaining consistent physician coverage is essential to the daily operations of any healthcare facility. From managing patient appointments to supporting hospital departments, having qualified medical professionals available when needed plays an important role in keeping healthcare services running smoothly.",
+      },
+      {
+        kind: "p",
+        text: "However, staffing challenges can arise at any time. A physician's unexpected absence, an unfilled position, increasing patient demand, or delays in recruitment can affect how a facility manages its daily responsibilities.",
+      },
+      {
+        kind: "p",
+        text: "When these gaps occur, the challenge is not simply finding someone to fill a schedule. It is making sure patients continue to have access to the medical services they need while existing healthcare teams receive the support necessary to manage their responsibilities.",
+      },
+      {
+        kind: "p",
+        text: "For healthcare organizations, maintaining continuity of care requires thoughtful staffing decisions, dependable physician coverage, and the ability to respond when workforce needs change.",
+      },
+
+      { kind: "h2", text: "5 Ways Temporary Physician Coverage Supports Healthcare Facilities" },
+
+      { kind: "h2", text: "1. Helps Maintain Access to Patient Care" },
+      {
+        kind: "p",
+        text: "When a physician position becomes vacant or a provider is temporarily unavailable, patients may experience longer waiting times, postponed appointments, or changes to their treatment schedules.",
+      },
+      {
+        kind: "p",
+        text: "Arranging temporary physician coverage can help facilities maintain appointment availability and continue providing essential medical services. Having qualified providers available can also help reduce the need to redirect patients or make significant changes to department schedules.",
+      },
+
+      { kind: "h2", text: "2. Supports Existing Medical Teams" },
+      {
+        kind: "p",
+        text: "Staffing shortages often mean that remaining physicians and healthcare professionals must take on additional responsibilities. Over time, this can create heavier workloads and make it more difficult to manage demanding schedules.",
+      },
+      {
+        kind: "p",
+        text: "Additional physician coverage can help distribute clinical responsibilities among available providers. This gives existing medical teams more support and helps facilities manage their staffing needs without placing the entire burden on their permanent staff.",
+      },
+
+      { kind: "h2", text: "3. Addresses Unexpected Staffing Changes" },
+      {
+        kind: "p",
+        text: "Not all staffing challenges come with advance notice. Unexpected resignations, medical leaves, family emergencies, and sudden changes in patient volume can create immediate coverage needs.",
+      },
+      {
+        kind: "p",
+        text: "Having access to temporary physician staffing solutions gives healthcare facilities another option when responding to these situations. Depending on provider availability and credentialing requirements, temporary coverage can help address gaps while administrators work on longer-term arrangements.",
+      },
+
+      { kind: "h2", text: "4. Helps Maintain Department Operations" },
+      {
+        kind: "p",
+        text: "An unfilled physician position can affect more than one person's schedule. It may also influence department operations, appointment availability, patient flow, and the workload of other medical professionals.",
+      },
+      {
+        kind: "p",
+        text: "With appropriate physician coverage, facilities can work toward maintaining their existing schedules, supporting department responsibilities, and reducing operational disruptions.",
+      },
+      {
+        kind: "p",
+        text: "The right provider match is particularly important when specialized clinical experience or specific departmental requirements must be considered.",
+      },
+
+      { kind: "h2", text: "5. Bridges Staffing Gaps During Permanent Recruitment" },
+      {
+        kind: "p",
+        text: "Finding and hiring a permanent physician takes time. Facilities need to identify qualified candidates, review credentials, conduct interviews, and complete hiring and onboarding requirements.",
+      },
+      {
+        kind: "p",
+        text: "During this period, temporary physician coverage can help facilities manage immediate staffing needs while permanent recruitment continues.",
+      },
+      {
+        kind: "p",
+        text: "This allows healthcare organizations to focus on finding the right long-term candidate without leaving existing teams to manage every aspect of an unfilled position.",
+      },
+
+      { kind: "h2", text: "Building a More Reliable Healthcare Workforce" },
+      {
+        kind: "p",
+        text: "Maintaining continuity of care requires more than responding to staffing shortages as they happen. Healthcare organizations benefit from having a staffing strategy that considers both immediate coverage needs and long-term workforce planning.",
+      },
+      {
+        kind: "p",
+        text: "Temporary physician coverage can be a valuable part of that strategy, helping facilities respond to unexpected changes, support existing medical teams, and maintain access to important healthcare services.",
+      },
+      {
+        kind: "p",
+        text: "At Orchard Corp, we understand that every healthcare facility has different staffing priorities. We work with healthcare organizations to connect them with qualified physicians and advanced practice providers across various specialties, taking into consideration their coverage requirements, clinical needs, and operational goals.",
+      },
+      {
+        kind: "p",
+        text: "Whether your facility needs support with an unexpected absence, an ongoing vacancy, or additional physician coverage, our team is ready to discuss potential staffing solutions.",
+      },
+    ],
+    // Written for facilities, and the draft closes on the coverage request
+    // rather than the general inquiry the default CTA uses.
+    cta: {
+      heading: "Is Your Facility Looking for Dependable Physician Coverage?",
+      paragraphs: [
+        "Let's talk about your staffing needs and explore how Orchard Corp can support your healthcare organization.",
+        "Orchard Corp — connecting healthcare organizations with the providers they need.",
+      ],
+      label: "Connect with Orchard Corp",
+      to: "/client-inquiry",
     },
   },
 ];
